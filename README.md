@@ -67,4 +67,3 @@ start target\site\jacoco\index.html
 - [Requirements and code mapping](docs/REQUIREMENTS.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Database](docs/DATABASE.md)
-- [Handoff report: verification, limitations and testing notes](docs/HANDOFF.md)
